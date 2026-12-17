@@ -1,0 +1,488 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #fff0f5;
+    color: #573c4b;
+}
+
+.screen {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 15% 20%, #ffe0eb 0, transparent 30%),
+        radial-gradient(circle at 85% 80%, #ffd6e5 0, transparent 30%),
+        #fff5f7;
+}
+
+.welcome-card {
+    width: 100%;
+    max-width: 520px;
+    padding: 55px 30px;
+    text-align: center;
+
+    background: #fffaf5;
+    border: 4px solid #f5b6ca;
+    border-radius: 18px;
+
+    box-shadow:
+        0 8px 0 #e9a2bb,
+        0 15px 35px rgba(190, 105, 140, 0.15);
+
+    position: relative;
+    z-index: 2;
+
+    animation: appear 0.8s ease;
+}
+
+.small-title {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 9px;
+    line-height: 1.8;
+    color: #c47c9a;
+    margin-bottom: 30px;
+}
+
+.pixel-heart {
+    font-size: 65px;
+    color: #ed8eae;
+    margin-bottom: 25px;
+
+    animation: heartbeat 1.5s infinite;
+}
+
+h1 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: clamp(19px, 5vw, 27px);
+    line-height: 1.7;
+    color: #d66f98;
+    margin-bottom: 25px;
+}
+
+.welcome-text {
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.sub-text {
+    font-size: 14px;
+    color: #a47c8e;
+    margin-bottom: 35px;
+}
+
+.start-button {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 12px;
+
+    padding: 19px 30px;
+
+    color: white;
+    background: #ed91b1;
+
+    border: none;
+    border-radius: 8px;
+
+    box-shadow: 0 5px 0 #c96c91;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.start-button:hover {
+    transform: translateY(-3px);
+    background: #e47fa4;
+    box-shadow: 0 8px 0 #c96c91;
+}
+
+.start-button:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #c96c91;
+}
+
+.footer-text {
+    margin-top: 35px;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 8px;
+    color: #c69aab;
+}
+
+.decoration {
+    position: absolute;
+    z-index: 1;
+    user-select: none;
+    pointer-events: none;
+}
+
+.heart {
+    color: #ed9db8;
+    font-size: 45px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.heart-one {
+    top: 15%;
+    left: 12%;
+}
+
+.heart-two {
+    bottom: 15%;
+    right: 12%;
+    animation-delay: 1s;
+}
+
+.star {
+    color: #e8b6a1;
+    font-size: 35px;
+    animation: float 4s ease-in-out infinite;
+}
+
+.star-one {
+    top: 25%;
+    right: 15%;
+}
+
+.star-two {
+    bottom: 23%;
+    left: 15%;
+    animation-delay: 1.5s;
+}
+
+.hidden {
+    display: none !important;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    .welcome-card {
+        padding: 45px 20px;
+    }
+
+    .small-title {
+        font-size: 8px;
+    }
+
+    .welcome-text {
+        font-size: 17px;
+    }
+
+    .sub-text {
+        font-size: 13px;
+    }
+
+    .heart {
+        font-size: 30px;
+    }
+
+    .star {
+        font-size: 25px;
+    }
+} 
+
+#questionProgress {
+    margin: 20px 0;
+    font-size: 13px;
+    color: #d77b9b;
+}
+
+#questionTitle {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+#questionText {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+#answerOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.answer-option {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #f2bfd0;
+    border-radius: 12px;
+    background: #fff8fa;
+    color: #75475a;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.answer-option:hover {
+    background: #ffe5ed;
+}
+
+.answer-option.selected {
+    background: #f7c5d5;
+    border-color: #d77b9b;
+}
+
+#nextButton {
+    margin-top: 22px;
+}
+
+#nextButton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+.cake-image {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 12px;
+    object-fit: contain;
+}
+#countdown {
+    font-size: 70px;
+    font-weight: bold;
+    color: #d77b9b;
+    animation: countdownPop 1s ease-in-out;
+}
+
+@keyframes countdownPop {
+    0% {
+        transform: scale(0.4);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+}
+
+.cake-image {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 12px;
+    object-fit: contain;
+    animation: cakeFloat 2.5s ease-in-out infinite;
+}
+
+@keyframes cakeFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+#cakeRevealContent {
+    animation: revealCake 1.2s ease forwards;
+}
+
+@keyframes revealCake {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.memory-item {
+    margin: 25px auto;
+    max-width: 350px;
+    animation: memoryFade 1s ease forwards;
+}
+
+.memory-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 5px solid white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.memory-item p {
+    font-size: 13px;
+    color: #d77b9b;
+    margin-top: 12px;
+}
+
+@keyframes memoryFade {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.envelope {
+    position: relative;
+    width: 220px;
+    height: 145px;
+    margin: 35px auto;
+    background: #f4b9cc;
+    border-radius: 8px;
+    perspective: 600px;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #f8cbd8;
+    border-radius: 8px;
+}
+
+.envelope-letter {
+    position: absolute;
+    z-index: 1;
+    width: 85%;
+    height: 110px;
+    left: 7.5%;
+    top: 15px;
+    background: #fff8fa;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    transition: transform 0.8s ease;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    background: #efa9bf;
+    clip-path: polygon(0 100%, 50% 45%, 100% 100%);
+}
+
+.envelope-flap {
+    position: absolute;
+    z-index: 3;
+    inset: 0;
+    background: #e99ab5;
+    clip-path: polygon(0 0, 100% 0, 50% 60%);
+    transform-origin: top;
+    transition: transform 0.8s ease;
+}
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.envelope.open .envelope-letter {
+    transform: translateY(-75px);
+}
+
+#finalLetter {
+    margin-top: 35px;
+    text-align: left;
+    line-height: 1.8;
+    animation: memoryFade 1.2s ease forwards;
+}
+
+#finalLetter h2,
+#finalLetter h3 {
+    text-align: center;
+    color: #d77b9b;
+}
+
+#finalLetter p {
+    font-size: 14px;
+    color: #75475a;
+    margin: 15px 0;
+}
+.music-control {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: #fff8fa;
+    border: 2px solid #f2bfd0;
+    border-radius: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+#musicToggle {
+    border: none;
+    background: transparent;
+    color: #d77b9b;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+#musicVolume {
+    width: 65px;
+    accent-color: #d77b9b;
+    cursor: pointer;
+}
+
+@media (max-width: 480px) {
+    .music-control {
+        top: 10px;
+        right: 10px;
+        padding: 6px 9px;
+    }
+}

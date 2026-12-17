@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cake of Us ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Pixel-style font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="screen">
+
+        <div class="decoration heart heart-one">♡</div>
+        <div class="decoration heart heart-two">♥</div>
+        <div class="decoration star star-one">✦</div>
+        <div class="decoration star star-two">✧</div>
+
+        <section class="welcome-card" id="welcomeScreen">
+
+            <p class="small-title">A LITTLE SURPRISE FOR YOU</p>
+
+            <div class="pixel-heart">♥</div>
+
+            <h1>Hey, ghệ ơi!</h1>
+
+            <p class="welcome-text">
+                I have something special<br>
+                waiting for you...
+            </p>
+
+            <p class="sub-text">
+                Are you ready to begin our little journey?
+            </p>
+
+            <button id="startButton" class="start-button">
+                START ♡
+            </button>
+
+            <p class="footer-text">
+                MADE WITH LOVE · 17.12.2026
+            </p>
+
+        </section>
+
+        <!-- Placeholder for the next screen -->
+
+<section class="welcome-card hidden" id="quizScreen">
+    <p class="small-title">CAKE OF US</p>
+    <h1>Love Quiz ♡</h1>
+
+    <p class="welcome-text">
+        A little journey through<br>
+        our first 6 months together.
+    </p>
+
+    <div id="questionProgress">Question 1 / 5</div>
+    <h2 id="questionTitle"></h2>
+    <p id="questionText"></p>
+    <div id="answerOptions"></div>
+
+    <button id="nextButton" disabled>Next ♡</button>
+</section>
+
+<section class="welcome-card hidden" id="quizEndScreen">
+    <p class="small-title">CAKE OF US</p>
+    <h1>That's Us! ♡</h1>
+    <p class="welcome-text">
+        There are no wrong answers<br>
+        when it comes to us. ❤️
+    </p>
+</section>
+
+<section class="welcome-card hidden" id="cakeScreen">
+    <div id="countdown">3</div>
+
+    <div id="cakeRevealContent" class="hidden">
+        <p class="small-title">CAKE OF US</p>
+        <h1>Our Little Celebration ♡</h1>
+
+        <img
+            src="assets/cake/7a270113813910e2c23f22aa19f82e09.jpg"
+            alt="Our anniversary cake"
+            class="cake-image"
+        >
+
+        <p class="welcome-text">
+            Six months of memories, laughter and love. ❤️
+        </p>
+
+        <p class="sub-text">
+            There are no wrong answers when it comes to us. ❤️
+        </p>
+
+        <button id="memoriesButton">See Our Memories ♡</button>
+    </div>
+</section>
+
+<section class="welcome-card hidden" id="memoriesScreen">
+    <p class="small-title">CAKE OF US</p>
+    <h1>Our Little Memories ♡</h1>
+
+    <p class="welcome-text">
+        Every picture holds a little piece of us.
+    </p>
+
+    <div class="memory-item">
+        <img
+            src="assets/photos/952324315_29583951097905857_3420937087669857263_n.jpg"
+            alt="Our memory 1"
+        >
+    </div>
+
+    <div class="memory-item">
+        <img
+            src="assets/photos/952373757_2566436377182354_6713528366675570967_n.jpg"
+            alt="Our photobooth memories"
+        >
+        <p>Three little moments, one beautiful memory. ♡</p>
+    </div>
+
+    <div class="memory-item">
+        <img
+            src="assets/photos/957979525_1843350656991334_6688254490183633560_n.jpg"
+            alt="Our memory 3"
+        >
+    </div>
+
+    <button id="goToEnvelopeButton">
+        One Last Surprise ♡
+    </button>
+</section>
+
+<section class="welcome-card hidden" id="envelopeScreen">
+    <p class="small-title">CAKE OF US</p>
+    <h1>One Last Thing... ♡</h1>
+
+    <p class="welcome-text">
+        I have something to tell you.
+    </p>
+
+    <div class="envelope" id="envelope">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter">💌</div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+    </div>
+
+    <button id="openLetterButton">
+        Open My Letter ♡
+    </button>
+
+    <div id="finalLetter" class="hidden">
+        <h2>💌 A Letter to You</h2>
+
+        <p>
+            I hope that one day, I’ll be able to trust you completely again.
+        </p>
+
+        <p>
+            Thank you for these past six months. We’ve shared so many emotions,
+            both happy and sad. But despite everything, we still chose to stay
+            rather than walk away.
+        </p>
+
+        <p>
+            I know there will be arguments and disagreements ahead of us.
+            All I hope is that we never push each other beyond our limits,
+            and that we continue choosing to understand each other and move forward together.
+        </p>
+
+        <p>
+            To me, love is not just about feelings. It is also about responsibility,
+            commitment, and challenges.
+        </p>
+
+        <p>So, I wonder...</p>
+
+        <h3>Will you be the one who walks beside me through it all? ❤️</h3>
+    </div>
+</section>
+
+
+
+
+    </main>
+
+  </main>
+
+<audio id="backgroundMusic" loop>
+    <source src="assets/music/Until You.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music-control">
+    <button id="musicToggle">♫ Music: OFF</button>
+
+    <input
+        type="range"
+        id="musicVolume"
+        min="0"
+        max="1"
+        step="0.1"
+        value="0.5"
+    >
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
